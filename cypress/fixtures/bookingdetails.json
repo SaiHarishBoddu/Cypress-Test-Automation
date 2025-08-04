@@ -1,0 +1,12 @@
+{
+  "name": "John Doe",
+  "address": "123 Main St.",
+  "city": "San Francisco",
+  "state": "CA",
+  "zipCode": "94105",
+  "cardType": "Visa",
+  "creditCardNumber": "4111111111111111",
+  "creditCardMonth": "12",
+  "creditCardYear": "2025",
+  "nameOnCard": "John Doe"
+}
